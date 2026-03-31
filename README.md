@@ -1,18 +1,34 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B0B0F,50:1A0B2E,100:2E1065&text=Mohammed%20Thanseeh%20T&fontSize=38&fontColor=EDE9FE&fontAlignY=38&animation=fadeIn&desc=Computer%20Science%20Student%20%7C%20AI%20%26%20Data%20Science&descAlignY=58&descSize=16"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f0c29,50:302b63,100:8e2de2&text=Mohammed%20Thanseeh%20T&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Computer%20Science%20Student%20•%20AI%20Enthusiast%20•%20Flutter%20Developer&descAlignY=58&descSize=18" />
 
 </div>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+StudyHub;Focused+on+AI+and+real-world+products;Learning+through+execution;Designing+clean+and+premium+interfaces"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=26&pause=1000&color=C084FC&center=true&vCenter=true&width=900&lines=Computer+Science+Student;AI+%26+Data+Science+Enthusiast;Building+StudyHub+for+students;Flutter+Developer;Learning+by+building+real+projects" />
+
+</div>
+<div align="center">
+
+<a href="https://github.com/zerix-cmd">
+  <img src="https://img.shields.io/badge/GitHub-zerix--cmd-111111?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.instagram.com/dp_.i1ot">
+  <img src="https://img.shields.io/badge/Instagram-dp_.i1ot-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=zerix-cmd&style=for-the-badge&color=7C3AED" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/zerix-cmd?style=for-the-badge&color=6D28D9&label=Followers" />
+<img src="https://img.shields.io/github/stars/zerix-cmd?style=for-the-badge&color=8B5CF6&label=Stars" />
 
 </div>
 
 ---
 
-## Profile
+# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
+---
+
+## 👨‍💻 About Me
 
 ```yaml
 name: Mohammed Thanseeh T
@@ -23,5 +39,5 @@ focus:
   - Artificial Intelligence
   - Data Science
   - Flutter Development
-  - Product Design
-current_project: StudyHub
+  - Premium UI/UX
+currently_building: StudyHub
