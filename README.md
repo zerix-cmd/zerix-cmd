@@ -23,7 +23,7 @@
 ##  About Me
 
 ```yaml
-name: Mohammed Thanseeh
+name: Mohammed Thanseeh T
 role: Computer Science Student
 focus:
   - Flutter Development
